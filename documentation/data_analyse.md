@@ -71,5 +71,3 @@ Nous avons également analysé la variance des pixels pour chaque chiffre indivi
 <div align="center">
        <img src="../graphiques/violin_plot_moyenne_gris_test.png" alt="MNIST Pixel Variance" style="width: 80%; max-width: 600px;">
 </div>
-
-## Composantes principales (PCA)

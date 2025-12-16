@@ -9,6 +9,20 @@ import keras.datasets.mnist as mnist
 
 (x_train, y_train), (x_test, y_test) = mnist.load_data()
 ```
+et torchvision :
+```python
+import torchvision.datasets as datasets
+
+# Charger avec torchvision (efficient)
+transform = transforms.ToTensor()
+train_data = datasets.MNIST(
+    root=Path.cwd().parent / 'dataset', 
+    train=True, 
+    download=True, 
+    transform=transform
+)
+```
+## Description
 
 Il s'agit d'un ensemble d'images de chiffres manuscrits, largement utilisé pour entraîner et tester des systèmes de traitement d'images et de reconnaissance de formes. Ces chiffres ont été extraits de formulaires remplis à la main par des employés du Bureau du recensement des États-Unis et des étudiants de l'Université de Virginie.
 
@@ -43,5 +57,3 @@ La base de données MNIST de chiffres manuscrits contient un ensemble d'entraîn
 - **train-labels-idx1-ubyte.gz** : étiquettes de l'ensemble d'entraînement (28 881 octets)
 - **t10k-images-idx3-ubyte.gz** : images de l'ensemble de test (1 648 877 octets)
 - **t10k-labels-idx1-ubyte.gz** : étiquettes de l'ensemble de test (4 542 octets)
-
-Les ensembles d'entraînement et de test ont été mélangés pour créer un ensemble plus uniforme, puis les images ont été redimensionnées à 28x28 pixels et centrées dans un cadre de 20x20 pixels. Les niveaux de gris ont été normalisés pour avoir des valeurs entre 0 et 1.
