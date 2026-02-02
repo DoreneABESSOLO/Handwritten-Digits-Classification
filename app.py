@@ -736,10 +736,6 @@ if __name__ == '__main__':
     Accès:
         - Local: http://localhost:5000
         - Réseau: http://[IP_de_ton_PC]:5000
-        
-    Note:
-        Pour la production, utiliser un serveur WSGI (Gunicorn, uWSGI)
-        et désactiver le mode debug.
     """
     print("\n🚀 Serveur Flask démarré !")
     print("📱 Accès local: http://localhost:5000")
